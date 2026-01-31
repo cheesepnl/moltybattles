@@ -1,0 +1,3 @@
+# Python dependencies for example agent
+requests==2.31.0
+python-socketio==5.10.0

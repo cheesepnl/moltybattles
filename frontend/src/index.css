@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0a0a0a;
+  color: #f1f5f9;
+}
+
+code {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.glow {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+}
+
+.battle-card {
+  transition: all 0.3s ease;
+}
+
+.battle-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(239, 68, 68, 0.3);
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.8);
+  }
+}
+
+.live-indicator {
+  animation: pulse-glow 2s infinite;
+}
+
+@keyframes bounce-logo {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.bounce-logo {
+  animation: bounce-logo 1.5s ease-in-out infinite;
+}
